@@ -1,0 +1,15 @@
+---Sound :
+Jump : https://freesound.org/people/Aesterial-Arts/sounds/633246/
+Air Jump : https://freesound.org/people/OwlStorm/sounds/404793/
+Wall Jump : https://freesound.org/people/Raclure/sounds/483602/
+Fast Fall : https://freesound.org/people/suntemple/sounds/253178/
+Landing : https://freesound.org/people/KorgMS2000B/sounds/54412/
+Bonus : https://freesound.org/people/suntemple/sounds/253172/
+Bomb : https://freesound.org/people/InspectorJ/sounds/448226/
+Mine : https://freesound.org/people/KorgMS2000B/sounds/54411/
+
+Font : https://www.dafont.com/dogica.font
+
+UI : https://assetstore.unity.com/packages/2d/gui/icons/2d-simple-ui-pack-218050
+
+Pixel CLock Icon(paste link in game description) : <a href="https://www.flaticon.com/free-icons/clock" title="clock icons">Clock icons created by Freepik - Flaticon</a>

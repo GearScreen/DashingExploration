@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ContentModelStore">
+    <e p="C:\Users\yoanl\.Rider2019.3\config\scratches" t="IncludeRecursive" />
+    <e p="C:\Users\yoanl\.Rider2019.3\system\extResources" t="IncludeRecursive" />
+    <e p="C:\Users\yoanl\.Rider2019.3\system\resharper-host\local\Transient\ReSharperHost\v193\SolutionCaches\_ExplorationGame.-778962981.00" t="ExcludeRecursive" />
+    <e p="D:\Documents\Unity\Unity GIT\ExplorationGame\ExplorationGame" t="IncludeRecursive">
+      <e p="Assembly-CSharp-Editor.csproj" t="IncludeRecursive" />
+      <e p="Assembly-CSharp-firstpass.csproj" t="IncludeRecursive" />
+      <e p="Assembly-CSharp.csproj" t="IncludeRecursive" />
+      <e p="Assets" t="Include">
+        <e p="ExampleAssets" t="Include">
+          <e p="Materials" t="Include" />
+          <e p="Models" t="Include" />
+          <e p="Prefabs" t="Include" />
+          <e p="Shaders" t="Include" />
+          <e p="Textures" t="Include">
+            <e p="Concrete" t="Include" />
+            <e p="Drywall" t="Include" />
+            <e p="Metal" t="Include" />
+            <e p="Plastic" t="Include" />
+            <e p="Props" t="Include">
+              <e p="Construction_Light" t="Include" />
+              <e p="Hammer" t="Include" />
+              <e p="HardHat" t="Include" />
+              <e p="Jigsaw" t="Include" />
+              <e p="Paint" t="Include" />
+            </e>
+            <e p="Wood" t="Include" />
+          </e>
+        </e>
+        <e p="ExplorationGame" t="Include">
+          <e p="AndroidExploration" t="Include">
+            <e p="AutoAction" t="Include">
+              <e p="AutoActions.cs" t="Include" />
+              <e p="ChangeColor_AutoAction.cs" t="Include" />
+              <e p="PosMovement_AutoAction.cs" t="Include" />
+            </e>
+            <e p="Bonus.cs" t="Include" />
+            <e p="ExplorationGameAssets.txt" t="Include" />
+            <e p="ExplorationGameManager.cs" t="Include" />
+            <e p="LevelsPortals.cs" t="Include" />
+            <e p="Parallax.cs" t="Include" />
+            <e p="PlayerUnit.cs" t="Include" />
+            <e p="Prefabs" t="Include">
+              <e p="Main" t="Include" />
+            </e>
+            <e p="Scene" t="Include" />
+            <e p="ScriptableObjects" t="Include" />
+            <e p="Shader" t="Include" />
+            <e p="ShopMenu.cs" t="Include" />
+            <e p="ShopProduct.cs" t="Include" />
+            <e p="Tiles" t="Include" />
+          </e>
+          <e p="CustomAssets" t="Include">
+            <e p="Materials" t="Include" />
+            <e p="Sounds" t="Include" />
+            <e p="Textures" t="Include" />
+            <e p="Video" t="Include" />
+          </e>
+          <e p="Scripts" t="Include">
+            <e p="Ads" t="Include">
+              <e p="AdsInitializer.cs" t="Include" />
+              <e p="InterstitialAdExample.cs" t="Include" />
+              <e p="UnityBannerAd.cs" t="Include" />
+            </e>
+            <e p="AudioManager.cs" t="Include" />
+            <e p="ButtonEvents.cs" t="Include" />
+            <e p="CustomScrollable.cs" t="Include" />
+            <e p="Gears.cs" t="Include" />
+            <e p="IgnoreMouseOver.cs" t="Include" />
+            <e p="LanguageManager.cs" t="Include" />
+            <e p="LeakControl.cs" t="Include" />
+            <e p="Procedural" t="Include">
+              <e p="BiomeSettings.cs" t="Include" />
+              <e p="Editor" t="Include">
+                <e p="NoiseMapEditor.cs" t="Include" />
+              </e>
+              <e p="NoiseMap.cs" t="Include" />
+              <e p="NoiseMapDraw.cs" t="Include" />
+            </e>
+            <e p="ReferenceHolder.cs" t="Include" />
+            <e p="SceneKeeper.cs" t="Include" />
+            <e p="StateMachine" t="Include">
+              <e p="CustomState.cs" t="Include" />
+              <e p="GoStateMachine.cs" t="Include" />
+              <e p="MultiState.cs" t="Include" />
+              <e p="State.cs" t="Include" />
+              <e p="StateMachine.cs" t="Include" />
+            </e>
+          </e>
+        </e>
+        <e p="Import" t="Include">
+          <e p="TextMesh Pro" t="Include">
+            <e p="Fonts" t="Include" />
+            <e p="Resources" t="Include">
+              <e p="Fonts &amp; Materials" t="Include" />
+            </e>
+            <e p="Shaders" t="Include">
+              <e p="TMP_SDF-Mobile.shader" t="Include" />
+              <e p="TMPro_Properties.cginc" t="Include" />
+            </e>
+          </e>
+        </e>
+        <e p="Joystick Pack" t="Include">
+          <e p="Examples" t="Include">
+            <e p="JoystickPlayerExample.cs" t="Include" />
+            <e p="JoystickSetterExample.cs" t="Include" />
+          </e>
+          <e p="Prefabs" t="Include" />
+          <e p="Scripts" t="Include">
+            <e p="Base" t="Include">
+              <e p="Joystick.cs" t="Include" />
+            </e>
+            <e p="Editor" t="Include">
+              <e p="DynamicJoystickEditor.cs" t="Include" />
+              <e p="FloatingJoystickEditor.cs" t="Include" />
+              <e p="JoystickEditor.cs" t="Include" />
+              <e p="VariableJoystickEditor.cs" t="Include" />
+            </e>
+            <e p="Joysticks" t="Include">
+              <e p="DynamicJoystick.cs" t="Include" />
+              <e p="FixedJoystick.cs" t="Include" />
+              <e p="FloatingJoystick.cs" t="Include" />
+              <e p="VariableJoystick.cs" t="Include" />
+            </e>
+          </e>
+          <e p="Sprites" t="Include">
+            <e p="All Axis Backgrounds" t="Include" />
+            <e p="Handles" t="Include" />
+          </e>
+        </e>
+        <e p="Materials" t="Include" />
+        <e p="Presets" t="Include">
+          <e p="Defaults" t="Include" />
+        </e>
+        <e p="Resources" t="Include">
+          <e p="BillingMode.json" t="Include" />
+          <e p="IAPProductCatalog.json" t="Include" />
+          <e p="StoreIcons" t="Include" />
+        </e>
+        <e p="Scenes" t="Include" />
+        <e p="Scripts" t="Include">
+          <e p="SimpleCameraController.cs" t="Include" />
+        </e>
+        <e p="Settings" t="Include" />
+        <e p="Standard Assets" t="Include">
+          <e p="Effects" t="Include">
+            <e p="ImageEffects" t="Include">
+              <e p="Scripts" t="Include">
+                <e p="PostEffectsBase.cs" t="Include" />
+                <e p="Tonemapping.cs" t="Include" />
+              </e>
+              <e p="Shaders" t="Include">
+                <e p="Tonemapper.shader" t="Include" />
+              </e>
+            </e>
+          </e>
+        </e>
+        <e p="TextMesh Pro" t="Include">
+          <e p="Documentation" t="Include" />
+          <e p="Fonts" t="Include">
+            <e p="LiberationSans - OFL.txt" t="Include" />
+          </e>
+          <e p="Resources" t="Include">
+            <e p="Fonts &amp; Materials" t="Include" />
+            <e p="LineBreaking Following Characters.txt" t="Include" />
+            <e p="LineBreaking Leading Characters.txt" t="Include" />
+            <e p="Sprite Assets" t="Include" />
+            <e p="Style Sheets" t="Include" />
+          </e>
+          <e p="Shaders" t="Include">
+            <e p="TMP_Bitmap-Custom-Atlas.shader" t="Include" />
+            <e p="TMP_Bitmap-Mobile.shader" t="Include" />
+            <e p="TMP_Bitmap.shader" t="Include" />
+            <e p="TMP_SDF Overlay.shader" t="Include" />
+            <e p="TMP_SDF SSD.shader" t="Include" />
+            <e p="TMP_SDF-Mobile Masking.shader" t="Include" />
+            <e p="TMP_SDF-Mobile Overlay.shader" t="Include" />
+            <e p="TMP_SDF-Mobile SSD.shader" t="Include" />
+            <e p="TMP_SDF-Surface-Mobile.shader" t="Include" />
+            <e p="TMP_SDF-Surface.shader" t="Include" />
+            <e p="TMP_SDF.shader" t="Include" />
+            <e p="TMP_Sprite.shader" t="Include" />
+            <e p="TMPro.cginc" t="Include" />
+            <e p="TMPro_Mobile.cginc" t="Include" />
+            <e p="TMPro_Surface.cginc" t="Include" />
+          </e>
+          <e p="Sprites" t="Include">
+            <e p="EmojiOne Attribution.txt" t="Include" />
+            <e p="EmojiOne.json" t="Include" />
+          </e>
+        </e>
+        <e p="TutorialInfo" t="Include">
+          <e p="Icons" t="Include" />
+          <e p="Scripts" t="Include">
+            <e p="Editor" t="Include">
+              <e p="ReadmeEditor.cs" t="Include" />
+            </e>
+            <e p="Readme.cs" t="Include" />
+          </e>
+        </e>
+        <e p="UnityPackages" t="Include">
+          <e p="Brackeys" t="Include">
+            <e p="2D Mega Pack" t="Include">
+              <e p="Backgrounds" t="Include" />
+              <e p="Characters" t="Include">
+                <e p="Animation" t="Include">
+                  <e p="Astronaut" t="Include" />
+                  <e p="Detective" t="Include" />
+                </e>
+                <e p="Blob Players" t="Include">
+                  <e p="Animation" t="Include" />
+                </e>
+                <e p="Fantasy" t="Include" />
+                <e p="Stickman" t="Include" />
+              </e>
+              <e p="Effects" t="Include">
+                <e p="Animation" t="Include" />
+              </e>
+              <e p="Enemies" t="Include">
+                <e p="Gothic" t="Include" />
+                <e p="Insects" t="Include">
+                  <e p="Animation" t="Include">
+                    <e p="Beetle" t="Include" />
+                    <e p="GiantBeetle" t="Include" />
+                  </e>
+                </e>
+              </e>
+              <e p="Environment" t="Include">
+                <e p="Arcade" t="Include" />
+                <e p="Farming" t="Include" />
+                <e p="Gold Miner" t="Include" />
+                <e p="Gothic" t="Include" />
+                <e p="Grungy" t="Include" />
+                <e p="Stick Figure-like" t="Include" />
+                <e p="Tiles" t="Include" />
+              </e>
+              <e p="Extra" t="Include" />
+              <e p="Food &amp; Plants" t="Include">
+                <e p="Crops" t="Include" />
+                <e p="Food" t="Include" />
+                <e p="Vegetation" t="Include" />
+              </e>
+              <e p="Items &amp; Icons" t="Include">
+                <e p="Arcade" t="Include" />
+                <e p="Cute" t="Include" />
+                <e p="Gold Miner" t="Include">
+                  <e p="Animation" t="Include" />
+                </e>
+                <e p="Gothic" t="Include" />
+                <e p="Grungy" t="Include" />
+                <e p="Minimalistic" t="Include" />
+                <e p="Pixel Art" t="Include" />
+                <e p="Stick Figure-like" t="Include" />
+              </e>
+              <e p="Platforms" t="Include" />
+              <e p="Shapes" t="Include" />
+              <e p="Sounds" t="Include" />
+              <e p="UI" t="Include">
+                <e p="Cursors" t="Include" />
+              </e>
+              <e p="Weapons &amp; Tools" t="Include" />
+            </e>
+          </e>
+          <e p="JsonNet-Lite" t="Include" />
+          <e p="OArielG" t="Include">
+            <e p="2DSimpleUIPack" t="Include">
+              <e p="Examples" t="Include">
+                <e p="Animations" t="Include">
+                  <e p="BlackContinueButton" t="Include" />
+                  <e p="BlackOptionsButton" t="Include" />
+                  <e p="BlackPlayButton" t="Include" />
+                  <e p="BlackQuitButton" t="Include" />
+                </e>
+                <e p="Graphics" t="Include" />
+                <e p="Prefabs" t="Include">
+                  <e p="HorizontalButtons" t="Include" />
+                  <e p="SmallButtons" t="Include" />
+                  <e p="VerticalButtons" t="Include" />
+                </e>
+                <e p="Scenes" t="Include" />
+              </e>
+              <e p="Sprites" t="Include" />
+            </e>
+          </e>
+        </e>
+      </e>
+      <e p="ExplorationGame.sln" t="IncludeFlat" />
+      <e p="obj" t="ExcludeRecursive" />
+      <e p="packages" t="ExcludeRecursive" />
+      <e p="Temp\Bin" t="ExcludeRecursive" />
+    </e>
+  </component>
+</project>
